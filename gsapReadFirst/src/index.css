@@ -1,0 +1,7 @@
+/* reset default margin and padding */
+body, html {
+  margin:8px;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
