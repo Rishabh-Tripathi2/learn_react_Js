@@ -1,4 +1,5 @@
 import First from "./classComponent/first"
+import Counter from "./functionComponent/counter"
 
 
 function App() {
@@ -6,7 +7,7 @@ function App() {
 
   return (
     <>
-      
+      <Counter/>
       <First/>
       <h3>
         Ram  dhre
