@@ -1,13 +1,17 @@
-import React ,{ useState } from "react"
+import { useState } from "react"
 
 
 function Counter() {
     const [count, setCounter]=useState(0);
-
+    function handle(){
+      setCounter(count+1);
+      setCounter(count+1);
+      setCounter(count+1);
+    }
   return (
     <>
         {count}
-        <button onClick={()=>setCounter(count+1)} >Incrense</button>
+        <button onClick={handle} >Incrense</button>
     </>
   )
 }
