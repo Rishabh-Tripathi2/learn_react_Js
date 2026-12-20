@@ -10,8 +10,7 @@ export class CaputeSnap extends Component {
     getSnapshotBeforeUpdate(prevProps,prevState){
         console.log("Before dom update");
         
-        console.log("PP",prevProps);
-        console.log("PS",prevState);
+        console.log("PP",prevProps,"ps",prevState);
         return null;
         
     }

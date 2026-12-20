@@ -2,8 +2,11 @@
 // import StateSet from "./classComponent/StateSet"
 // import Counter from "./functionComponent/counter"
 
-import CaputeSnap from "./classComponent/CaputeSnap"
-import ShouldMount from "./classComponent/shouldMount"
+import ComponetDidUpdate from "./classComponent/ComponetDidUpdate"
+
+// import CaputeSnap from "./classComponent/CaputeSnap"
+// import ProductShouldUpdate from "./classComponent/productShouldUpdate"
+// import ShouldMount from "./classComponent/shouldMount"
 
 // import DidMount from "./classComponent/DidMount"
 // import GetDeriedStateFormProps from "./classComponent/GetDeriedStateFormProps"
@@ -23,8 +26,9 @@ function App() {
 
       {/* <GetDeriedStateFormProps/> */}
       {/* <ShouldMount/> */}
-
-      <CaputeSnap/>
+        {/* <ProductShouldUpdate/> */}
+      {/* <CaputeSnap/> */}
+      <ComponetDidUpdate/>
     </>
   )
 }
