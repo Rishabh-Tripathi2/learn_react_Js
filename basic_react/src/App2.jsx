@@ -5,6 +5,9 @@
 // import UseStateX from "./functionComponent/UseStateX";
 
 import CallApI from "./functionComponent/CallApI";
+import StateCloure from "./functionComponent/StateCloure";
+import TrottingCall from "./functionComponent/TrottingCall";
+import WidthResizeAndotherEvent from "./functionComponent/WidthResizeAndotherEvent";
 
 function App2(){
     return (
@@ -18,7 +21,13 @@ function App2(){
 
         {/* <UnMountTimer/> */}
 
-        <CallApI/>
+        {/* <CallApI/>
+        <StateCloure/> */}
+
+        {/* <TrottingCall/> */}
+
+        <WidthResizeAndotherEvent/>
+
     </>
     )
 }
