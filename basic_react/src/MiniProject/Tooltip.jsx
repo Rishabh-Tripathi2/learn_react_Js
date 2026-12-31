@@ -1,30 +1,12 @@
 import { Box, Chip, IconButton, TextField } from "@mui/material";
 import { SendHorizonal } from "lucide-react";
-import { useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 function Tooltip() {
-  const [message, setMessage] = useState([
-    { mess: "Hey! How is your day going?" },
-    { mess: "Can you send me the notes from today?" },
-    { mess: "I will be there in 10 minutes." },
-    { mess: "Let me know once you reach home safely." },
-    { mess: "Did you check the latest React update?" },
-    { mess: "Let’s catch up for coffee this weekend." },
-    { mess: "Thanks a lot for your help earlier!" },
-    { mess: "Are we still on for the meeting at 4 PM?" },
-    { mess: "Just finished working on the project." },
-    { mess: "Happy Birthday! Have an amazing year ahead." },
-    { mess: "Call me whenever you get a free minute." },
-    { mess: "That sounds like a great plan to me." },
-    { mess: "Sorry, I missed your call. Everything okay?" },
-    { mess: "Where should we meet for lunch tomorrow?" },
-    { mess: "I am stuck in traffic right now." },
-    { mess: "Can you review my code when you have time?" },
-    { mess: "Good morning! Hope you have a productive day." },
-    { mess: "Don’t forget to bring your charger." },
-    { mess: "It was really nice talking to you today." },
-    { mess: "See you tomorrow morning!" },
-  ]);
+  const [message, setMessage] = useState(()=>{
+    const sv=localStorage.getItem('message');
+    return sv? JSON.parse(sv):[]
+  });
   const containerRef = useRef(null);
   const input_field = useRef(null);
   const shouldScrollRef = useRef(true);
@@ -33,6 +15,9 @@ function Tooltip() {
       containerRef.current.scrollTop = containerRef.current.scrollHeight;
     }
   }, [message]);
+  useEffect(()=>{
+      localStorage.setItem('message',JSON.stringify(message));
+  },[message])
   function scrollRef() {
     const element = containerRef.current;
     shouldScrollRef.current =
